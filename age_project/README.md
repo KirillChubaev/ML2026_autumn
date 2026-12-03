@@ -34,7 +34,18 @@ py -3.12 -m venv .venv
 
 На Linux/macOS используйте обычное окружение Python с Tkinter и CPU-версией
 PyTorch; `.cmd` предназначены для Windows. Эти платформы отдельно не проверялись.
+Если вылезает ошибка: " "py" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Setup failed. Read the error above. Python 3.12 x64 with Tkinter is required."
+Это значит, что Windows не находит Python Launcher — команду py. Сам Python при этом может быть установлен.
 
+Открой командную строку в папке age_project и проверь:
+```python --version```
+Затем запусти команды:
+
+```python -m venv .venv```
+
+```.venv\Scripts\python.exe -m pip install -r requirements.txt```
 ## Демо
 
 Файлы находятся в `bc/external`:
