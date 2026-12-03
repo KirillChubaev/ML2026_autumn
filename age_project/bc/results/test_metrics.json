@@ -1,0 +1,145 @@
+{
+  "n": 3435,
+  "accuracy": 0.5874818049490539,
+  "balanced_accuracy": 0.5353766531130362,
+  "macro_f1": 0.515442124221675,
+  "weighted_f1": 0.5893960895935794,
+  "cross_entropy": 1.0008007287979126,
+  "brier_multiclass": 0.526444872531181,
+  "ece_15_bins": 0.034344987195999176,
+  "mean_absolute_class_distance": 0.5336244541484716,
+  "within_one_class_accuracy": 0.9062590975254731,
+  "uncalibrated_metrics": {
+    "n": 3435,
+    "accuracy": 0.5874818049490539,
+    "balanced_accuracy": 0.5353766531130362,
+    "macro_f1": 0.515442124221675,
+    "weighted_f1": 0.5893960895935794,
+    "cross_entropy": 1.0327601432800293,
+    "brier_multiclass": 0.5310537110893765,
+    "ece_15_bins": 0.061951842058173445,
+    "mean_absolute_class_distance": 0.5336244541484716,
+    "within_one_class_accuracy": 0.9062590975254731
+  },
+  "temperature_scaling": {
+    "method": "single positive temperature fitted by val cross entropy",
+    "fit_split": "val",
+    "n": 3438,
+    "temperature": 1.4584319048683905,
+    "val_cross_entropy_before": 1.0665507052572474,
+    "val_cross_entropy_after": 1.0246829261855679,
+    "argmax_predictions_unchanged": true,
+    "validation_predictions_reproduced": true,
+    "test_used": false
+  },
+  "evaluated_at_utc": "2026-12-02T18:06:12.935738+00:00",
+  "selected_experiment": "resnet18_mlp_weighted_finetuned",
+  "checkpoint_sha256": "baaaf49ccdd25ecd1121902a70232db5bc9efbe15c2b02632294c3f6de5920d4",
+  "manifest_sha256": "d892b8ab37ebfe9f1b6acd0a7801af545c679ebc0dfc9336c5c729a53995e74a",
+  "inference_seconds_including_image_loading": 91.89486449997639,
+  "accuracy_ci95": [
+    0.5706589314757263,
+    0.6039945727664331
+  ],
+  "macro_f1_ci95": [
+    0.4977209483830425,
+    0.5339280049481867
+  ],
+  "bootstrap": "500 resamples by photo-similarity group; not person-level intervals",
+  "majority_baseline": {
+    "class": 2,
+    "category": "18–30",
+    "accuracy": 0.35458515283842795,
+    "macro_f1": 0.07479045776918117
+  },
+  "class_counts": [
+    497,
+    116,
+    1218,
+    730,
+    350,
+    241,
+    283
+  ],
+  "confusion_matrix": [
+    [
+      412,
+      49,
+      29,
+      5,
+      0,
+      2,
+      0
+    ],
+    [
+      15,
+      54,
+      37,
+      7,
+      1,
+      0,
+      2
+    ],
+    [
+      13,
+      98,
+      868,
+      208,
+      14,
+      12,
+      5
+    ],
+    [
+      2,
+      27,
+      255,
+      317,
+      69,
+      48,
+      12
+    ],
+    [
+      3,
+      2,
+      37,
+      91,
+      78,
+      102,
+      37
+    ],
+    [
+      1,
+      2,
+      8,
+      29,
+      33,
+      101,
+      67
+    ],
+    [
+      1,
+      0,
+      1,
+      11,
+      11,
+      71,
+      188
+    ]
+  ],
+  "neighboring_fraction_among_errors": 0.7727593507410021,
+  "predicted_distribution": [
+    447,
+    232,
+    1235,
+    668,
+    206,
+    336,
+    311
+  ],
+  "classifier_latency_cpu_threads_4": {
+    "median_ms": 43.68115001125261,
+    "p95_ms": 46.92217498959508,
+    "runs": 20
+  },
+  "checkpoint_bytes": 45058049
+}

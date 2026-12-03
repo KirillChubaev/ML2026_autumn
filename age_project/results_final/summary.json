@@ -1,0 +1,160 @@
+{
+  "status": "empirical_analysis_completed",
+  "image_files": 23708,
+  "ignored_non_image_files": 0,
+  "invalid_labels": 8,
+  "decode_errors": 0,
+  "decoder_warnings": 0,
+  "excluded_issue_files": 8,
+  "byte_duplicate_excess_readable": 390,
+  "pixel_duplicate_groups_valid": 375,
+  "pixel_duplicate_excess_valid": 390,
+  "duplicates_removed": 176,
+  "conflicting_age_files_excluded": 419,
+  "retained_images": 22909,
+  "age_min_retained": 1,
+  "age_max_retained": 116,
+  "dimensions": {
+    "200x200": 23708
+  },
+  "modes": {
+    "RGB": 23708
+  },
+  "formats": {
+    "JPEG": 23708
+  },
+  "quality_flags_review_only": {
+    "laplacian_variance_lt_50": 16363,
+    "mean_gray_lt_40": 10,
+    "mean_gray_gt_215": 6
+  },
+  "quality_quantiles": {
+    "laplacian_variance": {
+      "min": 1.1516835689544678,
+      "p25": 17.563344478607178,
+      "median": 31.511877059936523,
+      "p75": 60.09059524536133,
+      "max": 4627.95654296875
+    },
+    "gray_mean": {
+      "min": 25.80820083618164,
+      "p25": 105.31653213500977,
+      "median": 124.49559783935547,
+      "p75": 144.38411712646484,
+      "max": 239.39462280273438
+    }
+  },
+  "near_dhash_radius": 4,
+  "near_candidate_pairs": 13316,
+  "near_candidate_pairs_cross_split": 6073,
+  "near_candidates_auto_removed": false,
+  "identity_grouping": false,
+  "identity_disjointness_guaranteed": false,
+  "category_counts": [
+    {
+      "class_id": 0,
+      "category": "0–12",
+      "before_cleaning": 3413,
+      "retained": 3314,
+      "train": 2320,
+      "val": 497,
+      "test": 497
+    },
+    {
+      "class_id": 1,
+      "category": "13–17",
+      "before_cleaning": 819,
+      "retained": 776,
+      "train": 543,
+      "val": 117,
+      "test": 116
+    },
+    {
+      "class_id": 2,
+      "category": "18–30",
+      "before_cleaning": 8426,
+      "retained": 8124,
+      "train": 5687,
+      "val": 1219,
+      "test": 1218
+    },
+    {
+      "class_id": 3,
+      "category": "31–44",
+      "before_cleaning": 4992,
+      "retained": 4871,
+      "train": 3410,
+      "val": 731,
+      "test": 730
+    },
+    {
+      "class_id": 4,
+      "category": "45–54",
+      "before_cleaning": 2409,
+      "retained": 2332,
+      "train": 1632,
+      "val": 350,
+      "test": 350
+    },
+    {
+      "class_id": 5,
+      "category": "55–64",
+      "before_cleaning": 1683,
+      "retained": 1605,
+      "train": 1123,
+      "val": 241,
+      "test": 241
+    },
+    {
+      "class_id": 6,
+      "category": "65+",
+      "before_cleaning": 1958,
+      "retained": 1887,
+      "train": 1321,
+      "val": 283,
+      "test": 283
+    }
+  ],
+  "imbalance_max_min": 10.469072164948454,
+  "split_counts": {
+    "train": 16036,
+    "val": 3438,
+    "test": 3435
+  },
+  "config": {
+    "size": 224,
+    "seed": 42,
+    "normalization_default": "imagenet",
+    "resize": "RGB bilinear square",
+    "export_images": true
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2"
+  },
+  "manifest_sha256": "2e9b99a5ed176d806daf64ca05e3ea274ecc2cb1aad949589284fba761629f23",
+  "checks": {
+    "all_seven_classes_each_split": true,
+    "exact_hashes_disjoint": true,
+    "images_accounted_for": true,
+    "reviewed_photo_copies_removed": true
+  },
+  "class_weights_train": [
+    0.9874384236453202,
+    4.218889765851092,
+    0.4028234821271572,
+    0.6718056137410976,
+    1.4037114845938374,
+    2.03994402747742,
+    1.7341840596950362
+  ],
+  "near_candidate_pairs_before_review": 13902,
+  "review_confirmed_photo_pairs": 116,
+  "review_photo_groups": 109,
+  "review_excluded_files": 196,
+  "review_conflict_files": 168,
+  "review_same_age_copies_removed": 28,
+  "review_decisions_sha256": "890c2f7bbeb05f599136c9bb388d01937ee3e7f0f48f646c62a07fc7b93f61c2"
+}

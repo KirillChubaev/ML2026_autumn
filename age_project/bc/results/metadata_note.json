@@ -1,0 +1,8 @@
+{
+  "experiment": "resnet18_mlp_weighted_finetuned",
+  "field": "patience",
+  "recorded_in_original_metadata": 8,
+  "actual_fine_tuning_patience": 2,
+  "explanation": "The original run inherited the classifier patience metadata; the executed fine_tune.py loop stopped at stale >= 2. All three planned epochs completed. The saved model and selection record are preserved without changes. Future run metadata now explicitly records patience=2.",
+  "affects_model_weights_or_metrics": false
+}

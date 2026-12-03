@@ -1,0 +1,11 @@
+{
+  "method": "single positive temperature fitted by val cross entropy",
+  "fit_split": "val",
+  "n": 3438,
+  "temperature": 1.4584319048683905,
+  "val_cross_entropy_before": 1.0665507052572474,
+  "val_cross_entropy_after": 1.0246829261855679,
+  "argmax_predictions_unchanged": true,
+  "validation_predictions_reproduced": true,
+  "test_used": false
+}

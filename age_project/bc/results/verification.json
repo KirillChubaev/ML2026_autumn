@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "split_counts": {
+    "train": 16036,
+    "val": 3438,
+    "test": 3435
+  },
+  "strong_photo_pairs_cross_split": 0,
+  "cached_and_direct_logits_match": true,
+  "checkpoint_restricted_load_and_roundtrip": true,
+  "probability_shape_and_sum": true,
+  "temperature_argmax_invariant": true,
+  "augmentation_deterministic": true,
+  "blank_image_rejected": true,
+  "multiple_faces_detected": true,
+  "unicode_model_path_supported": true,
+  "test_predictions_computed": false
+}

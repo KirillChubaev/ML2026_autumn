@@ -1,0 +1,8 @@
+# Preserve byte hashes of manifests and experiment records
+* -text
+*.pt binary
+*.onnx binary
+*.npz binary
+*.docx binary
+*.png binary
+*.jpg binary

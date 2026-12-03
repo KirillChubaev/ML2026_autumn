@@ -1,0 +1,10 @@
+{
+  "runtime_bundle": "26.1123.11515",
+  "python": "3.12.14",
+  "tcl_tk": "8.6.12",
+  "origin": "Tcl/Tk resources copied from the authoritative bundled Python runtime into a shorter workspace path because Tcl initialization failed under the packaged application path. No system files changed.",
+  "licenses": [
+    "runtime/tcl/tcl8.6/license.terms",
+    "runtime/tcl/tk8.6/license.terms"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "experiment": "resnet18_mlp_weighted",
+  "architecture": "resnet18",
+  "head_type": "mlp",
+  "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "backbone_frozen": true,
+  "feature_standardization": "mean/std from original training features only",
+  "class_labels": [
+    "0–12",
+    "13–17",
+    "18–30",
+    "31–44",
+    "45–54",
+    "55–64",
+    "65+"
+  ],
+  "input_size": 224,
+  "input_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "input_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "class_weighted": true,
+  "augmentation_flip": false,
+  "optimizer": "AdamW",
+  "initial_lr": 0.001,
+  "batch_size": 256,
+  "weight_decay": 0.01,
+  "epochs_max": 40,
+  "patience": 8,
+  "best_epoch": 23,
+  "epochs_trained": 31,
+  "validation": {
+    "loss": 1.1619226932525635,
+    "objective": 1.1619226932525635,
+    "accuracy": 0.5497382198952879,
+    "macro_f1": 0.49631888610568253,
+    "balanced_accuracy": 0.5139339502264885
+  },
+  "elapsed_seconds": 10.162383099959698,
+  "trainable_parameters": 66567,
+  "total_parameters": 11243079,
+  "manifest_sha256": "d892b8ab37ebfe9f1b6acd0a7801af545c679ebc0dfc9336c5c729a53995e74a",
+  "seed": 42,
+  "torch": "2.15.0+cpu",
+  "checkpoint": "models/resnet18_mlp_weighted.pt"
+}

@@ -1,0 +1,54 @@
+Проверено 2 декабря 2026 года
+
+ResNet
+He, Zhang, Ren, Sun. Deep Residual Learning for Image Recognition. CVPR 2016.
+https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html
+
+MobileNetV2
+Sandler et al. MobileNetV2 Inverted Residuals and Linear Bottlenecks. CVPR 2018.
+https://openaccess.thecvf.com/content_cvpr_2018/papers/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.pdf
+
+Оценка возраста DEX
+Rothe, Timofte, Van Gool. DEX Deep EXpectation of Apparent Age from a Single Image.
+https://openaccess.thecvf.com/content_iccv_2015_workshops/w11/papers/Rothe_DEX_Deep_EXpectation_ICCV_2015_paper.pdf
+
+Перенос обучения и официальные начальные веса
+https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html
+https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html
+https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v2.html
+
+Калибровка
+Guo et al. On Calibration of Modern Neural Networks. ICML 2017.
+https://proceedings.mlr.press/v70/guo17a.html
+
+Метрики
+https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html
+https://scikit-learn.org/stable/modules/generated/sklearn.metrics.balanced_accuracy_score.html
+
+Детектор лиц
+https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+https://docs.opencv.org/4.x/df/d20/classcv_1_1FaceDetectorYN.html
+Версия ONNX, commit и SHA256 сохранены в detector.json.
+Модель YuNet имеет собственную MIT-лицензию, включённую в models/YUNET_LICENSE.txt.
+
+Датасет и условия
+https://susanqq.github.io/UTKFace/
+Только некоммерческое исследовательское использование. Права на изображения
+принадлежат первоначальным владельцам. Использована сторонняя копия из части А;
+её происхождение и SHA256 сохранены в UTKFACE_COPY_PROVENANCE.json.
+
+Внешние фотографии
+Полные URL, даты, ожидаемые категории и SHA256 сохранены в external/sources.json.
+Кредиты: NASA / Josh Valcarcel; NASA / Bill Ingalls.
+Правила использования NASA:
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Ни NASA, ни изображённые люди не представлены как одобрившие проект.
+
+Ресурсы интерфейса
+Tcl/Tk 8.6.12 из штатного Python runtime; лицензии находятся в runtime/tcl.
+https://github.com/tcltk/tcl/tree/core-8-6-12
+Код Torchvision: BSD 3 Clause; копия лицензии — TORCHVISION_LICENSE.txt.
+
+Сведения из источников отделены от собственных измерений:
+метрики моделей, журналы обучения, контрольные суммы и графики получены
+реальным выполнением кода на конкретном локальном наборе данных.

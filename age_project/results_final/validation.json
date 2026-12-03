@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "prepared_images_decoded": 22909,
+  "cross_split_original_hashes": 0,
+  "cross_split_prepared_hashes": 0,
+  "stratification_rounding_checked": true,
+  "batches": {
+    "train": {
+      "count": 16036,
+      "batch_shape": [
+        32,
+        3,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    },
+    "val": {
+      "count": 3438,
+      "batch_shape": [
+        32,
+        3,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    },
+    "test": {
+      "count": 3435,
+      "batch_shape": [
+        32,
+        3,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    }
+  },
+  "synthetic_test_note": "Run verify_pipeline.py separately; synthetic checks are not UTKFace statistics."
+}

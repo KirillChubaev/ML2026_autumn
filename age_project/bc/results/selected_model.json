@@ -1,0 +1,79 @@
+{
+  "selected_at_utc": "2026-12-02T18:04:21.619633+00:00",
+  "criterion": "highest validation macro F1, then lowest val cross entropy",
+  "test_has_not_been_used_for_selection": true,
+  "experiment": "resnet18_mlp_weighted_finetuned",
+  "metadata": {
+    "experiment": "resnet18_mlp_weighted_finetuned",
+    "architecture": "resnet18",
+    "head_type": "mlp",
+    "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+    "backbone_frozen": false,
+    "feature_standardization": "mean/std from original training features only",
+    "class_labels": [
+      "0–12",
+      "13–17",
+      "18–30",
+      "31–44",
+      "45–54",
+      "55–64",
+      "65+"
+    ],
+    "input_size": 224,
+    "input_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "input_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "class_weighted": true,
+    "augmentation_flip": true,
+    "optimizer": "AdamW",
+    "initial_lr": 0.0001,
+    "batch_size": 32,
+    "weight_decay": 0.01,
+    "epochs_max": 3,
+    "patience": 8,
+    "best_epoch": 3,
+    "epochs_trained": 3,
+    "validation": {
+      "loss": 1.0665507316589355,
+      "accuracy": 0.5759162303664922,
+      "macro_f1": 0.5104390225237517,
+      "balanced_accuracy": 0.5385708599044009
+    },
+    "elapsed_seconds": 2180.3035528999753,
+    "trainable_parameters": 8460295,
+    "total_parameters": 11243079,
+    "manifest_sha256": "d892b8ab37ebfe9f1b6acd0a7801af545c679ebc0dfc9336c5c729a53995e74a",
+    "seed": 42,
+    "torch": "2.15.0+cpu",
+    "checkpoint": "models/resnet18_mlp_weighted_finetuned.pt",
+    "fine_tuning_attempted": true,
+    "fine_tuning_base": "resnet18_mlp_weighted",
+    "fine_tuning_block": "layer4",
+    "batch_norm_statistics_frozen": true,
+    "image_augmentation": "horizontal flip p=.5; brightness/contrast ±15%; saturation ±10%; train only",
+    "backbone_lr": 2e-05,
+    "training_curve_note": "Online unweighted CE and accuracy on augmented train; val unaugmented. Epoch 0 means the frozen baseline remained best.",
+    "temperature_scaling": {
+      "method": "single positive temperature fitted by val cross entropy",
+      "fit_split": "val",
+      "n": 3438,
+      "temperature": 1.4584319048683905,
+      "val_cross_entropy_before": 1.0665507052572474,
+      "val_cross_entropy_after": 1.0246829261855679,
+      "argmax_predictions_unchanged": true,
+      "validation_predictions_reproduced": true,
+      "test_used": false
+    }
+  },
+  "checkpoint": "models/best_age_model.pt",
+  "checkpoint_sha256": "baaaf49ccdd25ecd1121902a70232db5bc9efbe15c2b02632294c3f6de5920d4",
+  "experiment_manifest_sha256": "d892b8ab37ebfe9f1b6acd0a7801af545c679ebc0dfc9336c5c729a53995e74a",
+  "compared_experiments": 7
+}

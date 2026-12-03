@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "images": 22909,
+  "test_images": 3435,
+  "metrics_recomputed_from_saved_probabilities": {
+    "n": 3435,
+    "accuracy": 0.5874818049490539,
+    "balanced_accuracy": 0.5353766531130362,
+    "macro_f1": 0.515442124221675,
+    "weighted_f1": 0.5893960895935794,
+    "cross_entropy": 1.0008007287979126,
+    "brier_multiclass": 0.526444872531181,
+    "ece_15_bins": 0.034344987195999176,
+    "mean_absolute_class_distance": 0.5336244541484716,
+    "within_one_class_accuracy": 0.9062590975254731
+  },
+  "split_groups_disjoint": true,
+  "sample_file_verified": true,
+  "checkpoint_restricted_load_verified": true,
+  "external_matches": 1,
+  "external_files": 3,
+  "document_pages": 46,
+  "navigation_page_numbers_verified": true,
+  "questions": 28,
+  "glossary_terms": 46,
+  "prior_results_unchanged": true,
+  "original_artifacts_hash_checked": 76
+}

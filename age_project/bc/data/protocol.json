@@ -1,0 +1,88 @@
+{
+  "date_moscow": "2026-12-02",
+  "seed": 42,
+  "source_manifest_sha256": "2e9b99a5ed176d806daf64ca05e3ea274ecc2cb1aad949589284fba761629f23",
+  "experiment_manifest_sha256": "d892b8ab37ebfe9f1b6acd0a7801af545c679ebc0dfc9336c5c729a53995e74a",
+  "images": 22909,
+  "split_counts": {
+    "train": 16036,
+    "val": 3438,
+    "test": 3435
+  },
+  "class_split_counts": {
+    "train": [
+      2320,
+      543,
+      5687,
+      3410,
+      1632,
+      1123,
+      1321
+    ],
+    "val": [
+      497,
+      117,
+      1219,
+      731,
+      350,
+      241,
+      283
+    ],
+    "test": [
+      497,
+      116,
+      1218,
+      730,
+      350,
+      241,
+      283
+    ]
+  },
+  "photo_rule": {
+    "candidate_dhash_radius": 4,
+    "gray_size": 64,
+    "ncc_min": 0.985,
+    "local_ssim_min": 0.9,
+    "ssim_window": 7
+  },
+  "photo_blocked_pairs": 396,
+  "photo_non_singleton_groups": 356,
+  "largest_photo_group": 4,
+  "identity_ids_available": false,
+  "person_disjointness_guaranteed": false,
+  "selection_metric": "validation macro F1; validation cross entropy breaks ties",
+  "test_policy": "No test inference until model selection is written to selected_model.json",
+  "planned_models": [
+    "ResNet18 ImageNet1K V1 frozen backbone",
+    "MobileNetV2 ImageNet1K V2 frozen backbone"
+  ],
+  "head_variants": [
+    "linear unweighted",
+    "linear weighted",
+    "MLP weighted dropout"
+  ],
+  "head_optimizer": "AdamW",
+  "head_lr": 0.001,
+  "head_batch_size": 256,
+  "head_epochs_max": 40,
+  "patience": 8,
+  "augmentation": "Optional training-only flipped image features for selected architecture; never val/test",
+  "fine_tuning": "Optional last block fine-tuning if CPU benchmark makes it practical; selected by val only",
+  "fine_tuning_actual_plan": {
+    "base": "resnet18_mlp_weighted",
+    "block": "layer4",
+    "epochs_max": 3,
+    "patience": 2,
+    "batch": 32,
+    "backbone_lr": 2e-05,
+    "head_lr": 0.0001,
+    "weight_decay": 0.01,
+    "bn_statistics": "frozen",
+    "augmentation": "horizontal flip; brightness and contrast \u00b115%; saturation \u00b110%; train only"
+  },
+  "calibration_plan": {
+    "method": "positive scalar temperature fitted by val cross entropy",
+    "before_final_test": true,
+    "argmax_unchanged": true
+  }
+}

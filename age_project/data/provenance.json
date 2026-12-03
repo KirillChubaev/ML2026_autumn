@@ -1,0 +1,14 @@
+{
+  "checked_date_moscow": "2026-12-02",
+  "downloaded_at_utc": "2026-12-02T16:25:49.949395+00:00",
+  "official_page": "https://susanqq.github.io/UTKFace/",
+  "official_cropped_folder_status": "HTTP 404 on 2026-12-02",
+  "download_url": "https://huggingface.co/datasets/py97/UTKFace-Cropped/resolve/e80f21fb21fa3631380c3cb634b79be3ac2f4cba/UTKFace.tar.gz?download=true",
+  "mirror_revision": "e80f21fb21fa3631380c3cb634b79be3ac2f4cba",
+  "archive_bytes": 106634631,
+  "sha256": "2c0655397b498e81b82d685ee74bee8c2e4364a5897caf3afec6ea48929024a7",
+  "mirror_is_official": false,
+  "official_archive_checksum_available": false,
+  "terms": "Non-commercial research only; original image owners retain copyright.",
+  "mirror_license_warning": "MIT metadata on mirror does not replace original image terms."
+}

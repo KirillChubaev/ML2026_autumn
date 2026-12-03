@@ -1,0 +1,31 @@
+# Installed libraries and environments
+.venv/
+**/.venv/
+_vendor/
+_ml_vendor/
+_cv_vendor/
+**/__pycache__/
+*.py[cod]
+# Downloaded and prepared dataset
+data/raw/
+data/*.tar.gz
+results_final/images/
+results_initial*/
+results_new*/
+# Generated caches and temporary checks
+**/cache/
+**/qa/
+.pytest_cache/
+.mypy_cache/
+demo_transfer/
+bc_repeat*/
+# Delivery archives and Office lock files
+*.zip
+~$*
+# Keep only the final age model, not intermediate checkpoints
+bc/models/*.pt
+!bc/models/best_age_model.pt
+# Local configuration
+.env
+.env.*
+*.log

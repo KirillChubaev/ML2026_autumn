@@ -1,0 +1,51 @@
+{
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "python": "3.12.14",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "cuda_available": false,
+  "runs": [
+    {
+      "architecture": "mobilenet_v2",
+      "threads": 2,
+      "batch_size": 16,
+      "seconds_per_batch": 0.6753158000065014,
+      "images_per_second": 23.692619067769428
+    },
+    {
+      "architecture": "mobilenet_v2",
+      "threads": 4,
+      "batch_size": 16,
+      "seconds_per_batch": 0.6085943999933079,
+      "images_per_second": 26.290087454265002
+    },
+    {
+      "architecture": "mobilenet_v2",
+      "threads": 6,
+      "batch_size": 16,
+      "seconds_per_batch": 0.5511543333414011,
+      "images_per_second": 29.029981317572503
+    },
+    {
+      "architecture": "resnet18",
+      "threads": 2,
+      "batch_size": 16,
+      "seconds_per_batch": 1.053909733328813,
+      "images_per_second": 15.181565834356046
+    },
+    {
+      "architecture": "resnet18",
+      "threads": 4,
+      "batch_size": 16,
+      "seconds_per_batch": 0.6791247333361147,
+      "images_per_second": 23.559736841569613
+    },
+    {
+      "architecture": "resnet18",
+      "threads": 6,
+      "batch_size": 16,
+      "seconds_per_batch": 0.562138200000239,
+      "images_per_second": 28.462751686316995
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "measure": "laplacian_variance",
+    "quartile": 1,
+    "cuts": [
+      17.497624397277832,
+      31.488581657409668,
+      59.88774585723877
+    ],
+    "n": 858,
+    "accuracy": 0.5571095571095571,
+    "balanced_accuracy": 0.4617626253330524,
+    "macro_f1": 0.4540019565989256,
+    "weighted_f1": 0.5563428343147429,
+    "cross_entropy": 1.031058669090271,
+    "brier_multiclass": 0.5462841038841365,
+    "ece_15_bins": 0.059305082459549796,
+    "mean_absolute_class_distance": 0.5862470862470862,
+    "within_one_class_accuracy": 0.8927738927738927
+  },
+  {
+    "measure": "laplacian_variance",
+    "quartile": 2,
+    "cuts": [
+      17.497624397277832,
+      31.488581657409668,
+      59.88774585723877
+    ],
+    "n": 878,
+    "accuracy": 0.5785876993166287,
+    "balanced_accuracy": 0.5120885539272165,
+    "macro_f1": 0.488189968449566,
+    "weighted_f1": 0.5810609805972564,
+    "cross_entropy": 1.0218381881713867,
+    "brier_multiclass": 0.5344288226736694,
+    "ece_15_bins": 0.03949490965159444,
+    "mean_absolute_class_distance": 0.55125284738041,
+    "within_one_class_accuracy": 0.8986332574031891
+  },
+  {
+    "measure": "laplacian_variance",
+    "quartile": 3,
+    "cuts": [
+      17.497624397277832,
+      31.488581657409668,
+      59.88774585723877
+    ],
+    "n": 837,
+    "accuracy": 0.6021505376344086,
+    "balanced_accuracy": 0.5467459469589719,
+    "macro_f1": 0.5214242646592064,
+    "weighted_f1": 0.6078944376900663,
+    "cross_entropy": 0.9776911735534668,
+    "brier_multiclass": 0.516138176406343,
+    "ece_15_bins": 0.05642732895973051,
+    "mean_absolute_class_distance": 0.4862604540023895,
+    "within_one_class_accuracy": 0.9283154121863799
+  },
+  {
+    "measure": "laplacian_variance",
+    "quartile": 4,
+    "cuts": [
+      17.497624397277832,
+      31.488581657409668,
+      59.88774585723877
+    ],
+    "n": 862,
+    "accuracy": 0.6125290023201856,
+    "balanced_accuracy": 0.5462388908318022,
+    "macro_f1": 0.531221917415049,
+    "weighted_f1": 0.6108606934217993,
+    "cross_entropy": 0.9716947674751282,
+    "brier_multiclass": 0.5085733364877343,
+    "ece_15_bins": 0.05381341046910828,
+    "mean_absolute_class_distance": 0.5092807424593968,
+    "within_one_class_accuracy": 0.9060324825986079
+  },
+  {
+    "measure": "gray_mean",
+    "quartile": 1,
+    "cuts": [
+      105.59255599975586,
+      124.72150039672852,
+      144.67305374145508
+    ],
+    "n": 849,
+    "accuracy": 0.5300353356890459,
+    "balanced_accuracy": 0.44196952448339505,
+    "macro_f1": 0.43302071706657486,
+    "weighted_f1": 0.527286494471171,
+    "cross_entropy": 1.0780448913574219,
+    "brier_multiclass": 0.5737995212397098,
+    "ece_15_bins": 0.032857699058642796,
+    "mean_absolute_class_distance": 0.591283863368669,
+    "within_one_class_accuracy": 0.8975265017667845
+  },
+  {
+    "measure": "gray_mean",
+    "quartile": 2,
+    "cuts": [
+      105.59255599975586,
+      124.72150039672852,
+      144.67305374145508
+    ],
+    "n": 884,
+    "accuracy": 0.579185520361991,
+    "balanced_accuracy": 0.5353558511527217,
+    "macro_f1": 0.5184565718848623,
+    "weighted_f1": 0.5830076847958966,
+    "cross_entropy": 1.0656907558441162,
+    "brier_multiclass": 0.5534375780024721,
+    "ece_15_bins": 0.05528298829475679,
+    "mean_absolute_class_distance": 0.5542986425339367,
+    "within_one_class_accuracy": 0.9027149321266968
+  },
+  {
+    "measure": "gray_mean",
+    "quartile": 3,
+    "cuts": [
+      105.59255599975586,
+      124.72150039672852,
+      144.67305374145508
+    ],
+    "n": 862,
+    "accuracy": 0.5823665893271461,
+    "balanced_accuracy": 0.5561455599540849,
+    "macro_f1": 0.5361867758671968,
+    "weighted_f1": 0.5880297489734021,
+    "cross_entropy": 1.013745903968811,
+    "brier_multiclass": 0.5376933196319666,
+    "ece_15_bins": 0.04687687638809951,
+    "mean_absolute_class_distance": 0.5278422273781903,
+    "within_one_class_accuracy": 0.9083526682134571
+  },
+  {
+    "measure": "gray_mean",
+    "quartile": 4,
+    "cuts": [
+      105.59255599975586,
+      124.72150039672852,
+      144.67305374145508
+    ],
+    "n": 840,
+    "accuracy": 0.6595238095238095,
+    "balanced_accuracy": 0.5301739444411124,
+    "macro_f1": 0.5146262643664457,
+    "weighted_f1": 0.6560830666763191,
+    "cross_entropy": 0.8411556482315063,
+    "brier_multiclass": 0.438633194208515,
+    "ece_15_bins": 0.03924780516397385,
+    "mean_absolute_class_distance": 0.4595238095238095,
+    "within_one_class_accuracy": 0.9166666666666666
+  }
+]

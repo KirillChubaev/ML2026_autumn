@@ -1,0 +1,16 @@
+{
+  "date_moscow": "2026-12-02",
+  "method": "Native Windows application manually driven through CUA",
+  "launcher": "Start_Demo.ps1",
+  "checkpoint": "models/best_age_model.pt",
+  "checkpoint_sha256": "baaaf49ccdd25ecd1121902a70232db5bc9efbe15c2b02632294c3f6de5920d4",
+  "file_picker_tested": true,
+  "file": "external/ayers_2024.jpg",
+  "detected_faces": 1,
+  "observed_category": "13–17",
+  "displayed_confidence_percent": 44.7,
+  "all_seven_scores_displayed": true,
+  "functional_check_passed": true,
+  "correct_prediction": false,
+  "window_closed_after_check": true
+}

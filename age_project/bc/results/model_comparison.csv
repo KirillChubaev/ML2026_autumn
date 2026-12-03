@@ -1,0 +1,8 @@
+﻿experiment,architecture,head_type,weighted,flip,best_epoch,epochs,val_accuracy,val_macro_f1,val_balanced_accuracy,val_loss,seconds,trainable_parameters,checkpoint
+resnet18_mlp_weighted_finetuned,resnet18,mlp,True,True,3,3,0.5759162303664922,0.5104390225237517,0.5385708599044009,1.0665507316589355,2180.3035528999753,8460295,models/resnet18_mlp_weighted_finetuned.pt
+resnet18_mlp_weighted,resnet18,mlp,True,False,23,31,0.5497382198952879,0.49631888610568253,0.5139339502264885,1.1619226932525635,10.162383099959698,66567,models/resnet18_mlp_weighted.pt
+mobilenet_v2_mlp_weighted,mobilenet_v2,mlp,True,False,10,18,0.5241419429901105,0.47608384406435167,0.4933241278431777,1.3299224376678467,7.147854800045025,164871,models/mobilenet_v2_mlp_weighted.pt
+resnet18_linear_unweighted,resnet18,linear,False,False,25,33,0.571262361838278,0.47040262547609035,0.46426781417014773,1.0927180051803589,5.042945300054271,3591,models/resnet18_linear_unweighted.pt
+mobilenet_v2_linear_unweighted,mobilenet_v2,linear,False,False,12,20,0.5529377545084352,0.46609645145913026,0.4625767309140061,1.1969844102859497,4.42965240002377,8967,models/mobilenet_v2_linear_unweighted.pt
+resnet18_linear_weighted,resnet18,linear,True,False,16,24,0.5020360674810936,0.45759102633519927,0.5019704180816059,1.241815209388733,3.681512900046073,3591,models/resnet18_linear_weighted.pt
+mobilenet_v2_linear_weighted,mobilenet_v2,linear,True,False,9,17,0.49941826643397325,0.4571661964136608,0.5001314410655581,1.3341025114059448,3.6279763000202365,8967,models/mobilenet_v2_linear_weighted.pt
